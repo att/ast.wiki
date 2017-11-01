@@ -18,6 +18,8 @@ export USE_CLANG=yes
 export CC=clang
 ```
 
+- To build with gcc on macOS you'll need to `export CC=/path/to/real/gcc` since the default */usr/bin/gcc* is actually an alias for `clang` but that sets up default clang behavior more like that of gcc. You can't actually build with */usr/bin/gcc* unless you also `export USE_CLANG=yes` (see the previous point).
+
 # Debugging
 - Disable register keyword to correctly see values in stacktraces ```sed -i 1i"#define register" src/lib/libast/include/ast.h```.
 - Compile with ```-O0 -ggdb3```

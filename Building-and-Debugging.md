@@ -9,6 +9,8 @@ sed -i 1i"#define register" src/lib/libast/include/ast.h
 ./bin/package make -S
 ```
 
+You probably should also do `export NPROC=4` (pick an appropriate value for your server) to avoid [issue #89](https://github.com/att/ast/issues/89).
+
 # Compilation
 - Build system behaves strangely with clang. Disable any gcc related flags if build does not work with clang.
 - To build with clang you need to do the following before running `bin/package make`:

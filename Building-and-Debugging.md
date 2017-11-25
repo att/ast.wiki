@@ -25,3 +25,6 @@ export CC=clang
 # Debugging
 - Disable register keyword to correctly see values in stacktraces ```sed -i 1i"#define register" src/lib/libast/include/ast.h```.
 - Compile with ```-O0 -ggdb3```
+- With Meson:
+  - ```meson test --wrapper valgrind <test name>``` to run tests under ```valgrind```.
+  - ```meson test --gdb <test name>``` to debug under ```gdb```.

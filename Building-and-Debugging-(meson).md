@@ -72,4 +72,5 @@ On macOS these tests are known to FAIL repeatedly:
 - `leaks`
 - `sigchld`
 - `signal`
+- `types`
 - `wchar`

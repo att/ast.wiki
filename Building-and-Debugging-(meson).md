@@ -20,11 +20,7 @@ Launch `meson` accordingly.
 
 E.g.
 ```sh
-CC=clang meson build
-```
-or
-```sh
-CC=gcc meson build
+CC=clang meson build       or      CC=gcc meson build
 ```
 
 # Compilation
@@ -34,7 +30,7 @@ From the root folder, enter:
 ```sh
 ninja -C build
 ```
-from the build folder
+from the build/ folder
 ```sh
 ninja
 ```
@@ -49,7 +45,7 @@ ninja -t clean
 ```
 
 ## macOS
-Use `CC=clang` or `CC=gcc`; both work nicely.
+Use `CC=clang` or `CC=gcc`; both work.
 
 # Debugging
 - Compile with ```-O0 -ggdb3```
@@ -60,11 +56,13 @@ Use `CC=clang` or `CC=gcc`; both work nicely.
 Some unit tests behave flakey.
 E.g. the `signal` tests are known to FAIL every now and then.
 At the moment, `glob` FAILs if LC_ALL is used and it is not set to 'C'.
+
 Every test case comes in 3 modes:
 - normal
 - shcomp - shell compile
 - C.UTF-8
-E.g. `glob` is run as `glob` (normal), `glob(shcomp)` and `glob(C.UTF-8)`
+
+E.g. `glob` is run as `glob`, `glob(shcomp)` and `glob(C.UTF-8)`
 
 On macOS these tests are known to FAIL repeatedly:
 - `builtin`

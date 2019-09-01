@@ -6,4 +6,14 @@ This document contains process for releasing new versions of ksh:
 
 3. Upload the tarballs created in previous step to GitHub.
 
-4. Drop an e-mail on mailing list about the new release and inform downstream maintainers about it.
+4. Drop an e-mail on mailing list about the new release and inform downstream maintainers about it. Here is the list of downstream maintainers:
+
+```
+floppym@gentoo.org
+mls@suse.com
+Boyuan Yang <byang@debian.org>
+"eric desrochers" <eric.desrochers@canonical.com>
+cy@FreeBSD.org
+eschwartz@archlinux.org
+smelror@gmail.com
+```

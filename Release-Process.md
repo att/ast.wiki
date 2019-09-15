@@ -16,4 +16,5 @@ Boyuan Yang <byang@debian.org>
 cy@FreeBSD.org
 eschwartz@archlinux.org
 smelror@gmail.com
+ryandesign@macports.org
 ```
